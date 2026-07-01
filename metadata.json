@@ -1,0 +1,6 @@
+{
+  "name": "Evol Sandbox",
+  "description": "An interactive 2D top-down neuroevolution sandbox simulator where creatures with brains driven by NEAT-like neural networks adapt, survive, reproduce, and evolve on an island with active climate, disasters, and god tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
